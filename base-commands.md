@@ -42,3 +42,6 @@ chmod 755 _file_
 - rw- = 6
 - r-x = 5
 - r-- = 4
+
+### System
+- df - a summary of the space user by all of the mounted file systems 
