@@ -21,12 +21,14 @@ drive_space() {
 }
 
 home_space() {
+	if [ "$(id -u)" = "0" ]; then
 	cat <<- _EOF_
 	<h2>Home directory space by user</h2>
 	<pre></pre>
 	Bytes Directory
 	$(du -s ./ --human-readable | sort -nr)
 	_EOF_
+	fi
 }
 
 system_info() {

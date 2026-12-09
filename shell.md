@@ -1,0 +1,14 @@
+### Test syntax
+ - -d _file_ - True if _file_ is a directory
+ - -e - True if file exists
+ - -f - True if file exists and is a regular file
+ - -L - True if file is a symbolic link
+ - -r - True if file is a file readable by you
+ - -w - true if file is a file writable by you
+ - -x - true if file is a file executable by you
+ - _file1_ -nt _file2_ - true if file1 is newer than file2
+ - file -ot file2 - true if file1 is older than file2
+ - -z _string_ - true if string is empty
+ - -n _string_ - true if string is not empty
+ - string1 = string2 - true if string1 equals string2
+ - string1 != string2 - true if string1 does not equal string2 
